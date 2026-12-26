@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Connect Express](https://stripe.com)**  
-
-  Industry-benchmark embedded payments and express onboarding suite handling hosted KYB/KYC verification, bank account linking, global split payouts, chargeback liability, and 1099 tax forms.
-
-
-
-- **[Payrix (by FIS / Worldpay)](https://payrix.com)**  
-
-  Full-service PayFac-as-a-Service platform enabling vertical SaaS companies to embed white-label merchant boarding, automated underwriting, split-funding, and merchant lifecycle management.
-
-
-
-- **[Finix](https://finix.com)**  
-
-  Payments infrastructure and PayFac platform providing hosted and API-driven merchant onboarding, real-time underwriting, omnichannel card/ACH processing, and granular fee-split waterfalls.
-
-
-
-- **[Rainforest](https://rainforestpay.com)**  
-
-  Embedded payment processing platform engineered specifically for vertical SaaS featuring white-label 3-minute merchant onboarding, instant approvals, and zero processor lock-in.
-
-
-
-- **[Tilled](https://tilled.com)**  
-
-  Turnkey PayFac-as-a-Service platform offering drop-in merchant onboarding components, automated underwriting, omnichannel payment acceptance, and revenue-sharing payouts.
-
-
-
-- **[Adyen for Platforms (Express Hosted Onboarding)](https://adyen.com)**  
-
-  Global single-platform payment and embedded financial suite delivering localized KYC/KYB onboarding flows, multi-currency sub-merchant split settlements, and unified risk management.
-
-
-
-- **[Square Onboarding (Square Connect / Web Payments)](https://squareup.com)**  
-
-  Omnichannel commerce and embedded onboarding API allowing partner platforms to board sellers rapidly for in-person POS and online card/wallet acceptance with instant payout access.
-
-
-
-- **[PayPal Commerce Platform (Multiparty / Braintree)](https://paypal.com)**  
-
-  Global marketplace and platform payments suite supporting co-branded partner onboarding, seller vetting, multi-party split payments, and global buyer wallet acceptance.
-
-
-
-- **[Mangopay](https://mangopay.com)**  
-
-  Modular e-wallet, escrow, and marketplace payment infrastructure specialized in European/global seller onboarding, automated KYB/UBO verification, and multi-currency split settlements.
-
-
-
-- **[Stax Connect](https://staxpayments.com)**  
-
-  All-in-one embedded payments and PayFac enablement platform offering white-label merchant enrollment, automated underwriting workflows, and unified payment facilitation APIs.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Stripe Connect Express](https://stripe.com)** | Industry-benchmark embedded payments and express onboarding suite handling hosted KYB/KYC verification, bank account linking, global split payouts, chargeback liability, and 1099 tax forms. | $2.00/monthly active account + 0.25% + $0.25 per payout (when platform sets pricing; $0 platform fee if Stripe handles pricing) + standard processing (2.9% + $0.30). | Free forever in Test Mode (unlimited test accounts, simulated charges, and payouts); live fees apply only on real transactions/payouts. |
+| **[Payrix (by FIS / Worldpay)](https://payrix.com)** | Full-service PayFac-as-a-Service platform enabling vertical SaaS companies to embed white-label merchant boarding, automated underwriting, split-funding, and merchant lifecycle management. | Wholesale interchange-plus buy-rates + custom platform markup (varies by volume/risk; no public flat rate card). | Free Sandbox environment (Payrix Pro portal & APIs with test cards/mock fees) provisioned after initial partner intake; no self-serve production free tier. |
+| **[Finix](https://finix.com)** | Payments infrastructure and PayFac platform providing hosted and API-driven merchant onboarding, real-time underwriting, omnichannel card/ACH processing, and granular fee-split waterfalls. | Card cost + 0.30% + $0.15/tx (platform markup) or direct IC+ / 0.00% + $0.15; ACH 1.00% (capped at $10) + $0.25. | Free forever Developer Sandbox (self-serve signup for API testing, simulated onboarding, webhooks, and custom fee profiles; no live money movement). |
+| **[Rainforest](https://rainforestpay.com)** | Embedded payment processing platform engineered specifically for vertical SaaS featuring white-label 3-minute merchant onboarding, instant approvals, and zero processor lock-in. | Interchange + 0.30% + $0.30/tx (for $0–$5M/mo volume); ACH/payouts ~$0.20/item; $0 PCI/ACH volume fee. | Free Sandbox environment (self-serve signup for API, low-code UI, and onboarding PoC testing); no time-limited production free trial. |
+| **[Tilled](https://tilled.com)** | Turnkey PayFac-as-a-Service platform offering drop-in merchant onboarding components, automated underwriting, omnichannel payment acceptance, and revenue-sharing payouts. | ~$500/month platform fee + 70%–75% revenue share on processing margins (for platforms under $5M/mo) + IC+ card processing. | Free Sandbox environment (self-serve API access, white-label onboarding, and card-present/online test flows without upfront charges). |
+| **[Adyen for Platforms (Express Hosted Onboarding)](https://adyen.com)** | Global single-platform payment and embedded financial suite delivering localized KYC/KYB onboarding flows, multi-currency sub-merchant split settlements, and unified risk management. | Interchange++ + Adyen markup (typically starting around 0.60% + $0.13 USD / €0.11 EUR fixed fee per tx; subject to minimum monthly invoice). | Free Test Account / Sandbox (Customer Area dashboard, simulated onboarding, and split-payment testing) granted after sales/partnerships vetting. |
+| **[Square Onboarding (Square Connect / Web Payments)](https://squareup.com)** | Omnichannel commerce and embedded onboarding API allowing partner platforms to board sellers rapidly for in-person POS and online card/wallet acceptance with instant payout access. | $0/month (Square Free plan) + 2.6% + $0.15 (in-person), 2.9% + $0.30 (Web Payments SDK/API), or 3.3% + $0.30 (Square-hosted online). | Free forever Square Free plan ($0/mo subscription, unlimited sellers/items, basic POS & invoicing); pay only per-transaction processing fees. |
+| **[PayPal Commerce Platform (Multiparty / Braintree)](https://paypal.com)** | Global marketplace and platform payments suite supporting co-branded partner onboarding, seller vetting, multi-party split payments, and global buyer wallet acceptance. | $0/month + 2.99% + $0.49/tx (cards) or 3.49% + $0.49/tx (PayPal/Venmo); Braintree starts at 2.89% + $0.29/tx. | Free forever Sandbox (`sandbox.paypal.com` & Braintree Sandbox with unlimited API, webhook, and test wallet/card simulations; $0 monthly fee). |
+| **[Mangopay](https://mangopay.com)** | Modular e-wallet, escrow, and marketplace payment infrastructure specialized in European/global seller onboarding, automated KYB/UBO verification, and multi-currency split settlements. | Tiered/volume-based starting around 1.4%–1.8% + €0.18–€0.25/tx for European cards (modular fees for e-wallets, payouts, FX, and KYC). | Free Developer Sandbox (full API, e-wallet split, test cards, and SCA bypass simulations); no permanent free tier for live production. |
+| **[Stax Connect](https://staxpayments.com)** | All-in-one embedded payments and PayFac enablement platform offering white-label merchant enrollment, automated underwriting workflows, and unified payment facilitation APIs. | $99/month (up to $150k/yr volume) + 0% markup on Interchange + $0.08/tx (card-present) or $0.15/tx (card-not-present). | No permanent free tier or standard public free trial (month-to-month contracts; occasional promotional first-month offers via direct sales). |
 
 
 
