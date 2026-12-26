@@ -102,7 +102,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Express-Merchant-Onboarding&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Express-Merchant-Onboarding&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Express-Merchant-Onboarding&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Express-Merchant-Onboarding&type=date&legend=top-left)
 
 ---
 
@@ -118,3 +118,16 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 ## ⚖️ Disclaimer
 
 This list is for informational and architectural reference purposes only. Pricing, valuations, and capabilities change frequently—always verify directly with the respective vendor or project documentation before making production or compliance decisions.
+
+---
+
+## ☕ Support
+
+Thank you for exploring **Awesome Express Merchant Onboarding**! 🙏
+
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new PayFac platforms or open-source tools
+- 📢 **Sharing** it with your fintech, payments, and engineering network
+
+If you'd like to support ongoing maintenance and curation, you can also buy me a coffee via **[GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**! ☕
