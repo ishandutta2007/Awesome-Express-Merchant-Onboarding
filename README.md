@@ -60,42 +60,42 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view stargazers.*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform used by PayFac and fintech operations teams to orchestrate KYB/KYC webhook pipelines, Slack underwriting alerts, and CRM merchant syncs.
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Flagship open-source payment orchestration switch written in Rust providing unified multi-processor checkout APIs, smart routing, automatic retries, PCI-compliant card vaulting, and merchant payment configurations.
 
-- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source composable data platform and back-office studio widely used by PayFac Risk & Underwriting teams to build manual KYB review queues and merchant lifecycle dashboards.
 
-- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   Modular open-source commerce engine with multi-vendor marketplace plugins, automated sub-merchant onboarding, and split-payment checkout workflows.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Durable execution platform ideal for long-running, fault-tolerant merchant onboarding sagas, asynchronous KYB document checks, and payout settlement retries.
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Mission-critical, strictly serializable open-source distributed financial accounting database written in Zig—engineered to track sub-merchant balances, split-payment waterfalls, reserves, and payouts at extreme throughput.
 
-- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Modern open-source conditional form and questionnaire engine ideal for building dynamic, multi-step Express Merchant Onboarding intake wizards with progressive disclosure.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Battle-tested open-source subscription billing and payments platform supporting multi-tenant merchant accounts, usage-based SaaS fee billing, invoicing, and 40+ payment gateway plugins.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Programmable, double-entry open-source financial ledger written in Go featuring the Numscript DSL to express complex marketplace fee splits, escrow holds, rolling reserves, and merchant payouts cleanly.
 
-- **[OpenSanctions (`opensanctions/opensanctions`)](https://github.com/opensanctions/opensanctions)** [![GitHub stars](https://img.shields.io/github/stars/opensanctions/opensanctions?style=social&color=white)](https://github.com/opensanctions/opensanctions/stargazers)  
+- **[OpenSanctions (`opensanctions/opensanctions`)](https://github.com/opensanctions/opensanctions)** [![GitHub_Stars](https://img.shields.io/github/stars/opensanctions/opensanctions?style=social&color=white)](https://github.com/opensanctions/opensanctions/stargazers)  
   Comprehensive open-source entity-matching and sanctions/PEP intelligence database aggregating global watchlists, corporate registries, and Politically Exposed Persons for automated merchant vetting.
 
-- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
   Open-source Go library and HTTP service for reading, writing, and validating NACHA ACH files for automated sub-merchant bank payouts and micro-deposit verification.
 
-- **[Moov Watchman (`moov-io/watchman`)](https://github.com/moov-io/watchman)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/watchman?style=social&color=white)](https://github.com/moov-io/watchman/stargazers)  
+- **[Moov Watchman (`moov-io/watchman`)](https://github.com/moov-io/watchman)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/watchman?style=social&color=white)](https://github.com/moov-io/watchman/stargazers)  
   High-speed open-source HTTP service and Go library for real-time OFAC sanctions list screening, entity fuzzy matching, and AML/KYB compliance checks during merchant onboarding.
 
 ---
@@ -110,7 +110,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 1. Fork this repository.
 2. Add or update a SaaS platform or open-source project in [README.md](README.md).
-3. Ensure pricing, company size, or GitHub star badges are accurate and properly formatted.
+3. Ensure pricing, company size, or GitHub Stars_Badges are accurate and properly formatted.
 4. Open a Pull Request with a clear summary of your changes.
 
 ---
